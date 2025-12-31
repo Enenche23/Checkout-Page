@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Page</title>
+</head>
+
+<body>
+  <main>
+    <h1>Checkout</h1>
+
+    <!-- Cart Section -->
+    <section aria-labelledby="cart-heading">
+      <h2 id="cart-heading">Your Cart</h2>
+      <img 
+        src="https://cdn.freecodecamp.org/curriculum/labs/cube.jpg" 
+        alt="A three-dimensional cube product preview">
+    </section>
+
+    <!-- Payment Section -->
+    <section aria-labelledby="payment-heading">
+      <h2 id="payment-heading">Payment Information</h2>
+
+      <form>
+        <fieldset>
+          <legend>Billing Details</legend>
+
+          <label for="card-name">Name on Card</label>
+          <input 
+            id="card-name" 
+            name="card-name" 
+            type="text" 
+            placeholder="John Doe"
+            autocomplete="cc-name"
+            required>
+
+          <label for="card-number">Card Number</label>
+          <input 
+            id="card-number" 
+            name="card-number" 
+            type="text"
+            placeholder="1234 5678 9012 3456"
+            autocomplete="cc-number"
+            aria-describedby="card-number-help"
+            required>
+          <p id="card-number-help">Enter numbers only, no dashes.</p>
+
+          <label for="country">
+            Country <span aria-hidden="true">*</span>
+          </label>
+          <input 
+            id="country" 
+            name="country" 
+            type="text"
+            placeholder="Nigeria"
+            autocomplete="country-name"
+            required>
+
+          <label for="email">
+            Email <span aria-hidden="true">*</span>
+          </label>
+          <input 
+            id="email" 
+            name="email" 
+            type="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required>
+
+          <label for="password">
+            Password <span aria-hidden="true">*</span>
+          </label>
+          <input 
+            id="password" 
+            name="password" 
+            type="password"
+            autocomplete="new-password"
+            required>
+
+          <button type="submit">Complete Payment</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
